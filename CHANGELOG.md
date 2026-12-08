@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [v0.4.12](https://github.com/livebook-dev/pythonx/tree/v0.4.12) (2026-12-08)
+
+### Added
+
+- Bump `fine` dependency to support both 0.1.x and 0.2.x ([#54](https://github.com/livebook-dev/pythonx/pull/54))
+
 ## [v0.4.11](https://github.com/livebook-dev/pythonx/tree/v0.4.11) (2026-10-24)
 
 ### Fixed
